@@ -60,6 +60,18 @@ def _live_series(symbol):
             continue
         dates.append(datetime.fromtimestamp(t, tz=timezone.utc).date().isoformat())
         out.append(round(c, 2))
+    # Drop single-day spikes that immediately revert (bad Yahoo ticks): a close
+    # >40% off BOTH neighbours is almost certainly bad data, not a real move (a
+    # genuine gap holds at least one neighbour). One stray print must not flip a
+    # closed call's hit via max()/min(), nor distort returns.
+    if len(out) >= 3:
+        keep = [True] * len(out)
+        for i in range(1, len(out) - 1):
+            prev, cur, nxt = out[i - 1], out[i], out[i + 1]
+            if prev > 0 and nxt > 0 and abs(cur / prev - 1) > 0.40 and abs(cur / nxt - 1) > 0.40:
+                keep[i] = False
+        dates = [d for d, k in zip(dates, keep) if k]
+        out = [c for c, k in zip(out, keep) if k]
     return dates, out
 
 
