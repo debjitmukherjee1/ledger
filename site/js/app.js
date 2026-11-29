@@ -86,8 +86,8 @@ function renderSummary() {
     ["Total calls", s.total_calls, ""],
     ["Hit rate (closed)", s.hit_rate_pct == null ? "—" : `${s.hit_rate_pct}%`, s.closed_calls ? `${s.closed_calls} closed` : "no closed calls yet"],
     ["Call alpha (avg)", s.avg_signed_alpha_pct == null ? "—" : pct(s.avg_signed_alpha_pct), s.directional_calls ? `${s.directional_right} of ${s.directional_calls} BUY/REDUCE calls right so far · ${s.hold_calls} HOLDs excluded` : ""],
-    ["Best call", s.best_call ? `${s.best_call.company}` : "—", s.best_call ? `${s.best_call.rating} · ${pct(s.best_call.signed_alpha)} call alpha` : ""],
-    ["Worst call", s.worst_call ? `${s.worst_call.company}` : "—", s.worst_call ? `${s.worst_call.rating} · ${pct(s.worst_call.signed_alpha)} call alpha` : ""],
+    ["Best call", s.best_call ? `${escL(s.best_call.company)}` : "—", s.best_call ? `${escL(s.best_call.rating)} · ${pct(s.best_call.signed_alpha)} call alpha` : ""],
+    ["Worst call", s.worst_call ? `${escL(s.worst_call.company)}` : "—", s.worst_call ? `${escL(s.worst_call.rating)} · ${pct(s.worst_call.signed_alpha)} call alpha` : ""],
   ];
   document.getElementById("summary-stats").innerHTML = stats.map(([label, val, sub]) => `
     <div class="stat">
@@ -141,7 +141,7 @@ function renderTable() {
         <td class="num">${c.direction ? `<span class="${cls(c.signed_alpha)}">${pct(c.signed_alpha)}</span>` : `<span class="no-target">HOLD</span>`}</td>
         <td class="num">${distCell}</td>
         <td class="num sparkline-cell">${sparkSvg(c.series)}</td>
-        <td class="num"><span class="status-pill ${c.status === "open" ? "is-open" : ""}">${c.status}</span>${hitBadge}</td>
+        <td class="num"><span class="status-pill ${c.status === "open" ? "is-open" : ""}">${escL(c.status)}</span>${hitBadge}</td>
       </tr>`;
   }).join("");
 }
@@ -205,12 +205,12 @@ function renderEventsStrip() {
     const ne = it.next_earnings;
     const days = ne ? it.days : null;
     const soon = days != null && days <= 7;
-    const dateHtml = ne ? ne.date : `<span class="no-date">—</span>`;
+    const dateHtml = ne ? escL(ne.date) : `<span class="no-date">—</span>`;
     const daysHtml = days != null ? `<span class="event-days">${daysLabel(days)}</span>` : "";
-    const title = ne ? `${ne.date} · source: ${ne.source} · as of ${ne.as_of || "—"}` : "No confirmed earnings date yet";
+    const title = ne ? `${escL(ne.date)} · source: ${escL(ne.source)} · as of ${escL(ne.as_of || "—")}` : "No confirmed earnings date yet";
     return `
-      <button type="button" class="event-chip${soon ? " soon" : ""}" data-ticker="${it.ticker}" title="${title}">
-        <span class="event-ticker">${it.ticker}</span>
+      <button type="button" class="event-chip${soon ? " soon" : ""}" data-ticker="${escL(it.ticker)}" title="${title}">
+        <span class="event-ticker">${escL(it.ticker)}</span>
         <span class="event-date">${dateHtml}</span>
         ${daysHtml}
       </button>`;
