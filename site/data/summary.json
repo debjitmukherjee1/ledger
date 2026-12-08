@@ -1,27 +1,27 @@
 {
-  "updated_at": "07 Dec 2026 17:24 UTC",
+  "updated_at": "08 Dec 2026 16:59 UTC",
   "total_calls": 15,
   "closed_calls": 3,
   "hit_rate_pct": 33.3,
-  "average_alpha_pct": 4.05,
+  "average_alpha_pct": 3.91,
   "directional_calls": 8,
-  "avg_signed_alpha_pct": 7.37,
+  "avg_signed_alpha_pct": 7.79,
   "directional_right": 5,
   "hold_calls": 7,
-  "hold_avg_abs_alpha_pct": 14.11,
+  "hold_avg_abs_alpha_pct": 13.92,
   "india_embargo_days": 365,
   "best_call": {
     "company": "NVIDIA",
     "rating": "REDUCE",
     "call_date": "2026-08-27",
-    "alpha": -36.07,
-    "signed_alpha": 36.07
+    "alpha": -36.66,
+    "signed_alpha": 36.66
   },
   "worst_call": {
     "company": "Eli Lilly",
     "rating": "REDUCE",
     "call_date": "2026-10-30",
-    "alpha": 5.01,
-    "signed_alpha": -5.01
+    "alpha": 5.89,
+    "signed_alpha": -5.89
   }
 }
