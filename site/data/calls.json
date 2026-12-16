@@ -1,5 +1,5 @@
 {
-  "updated_at": "14 Dec 2026 23:06 UTC",
+  "updated_at": "16 Dec 2026 01:26 UTC",
   "calls": [
     {
       "company": "Amazon",
@@ -15,10 +15,10 @@
       "report_url": "https://debjitmukherjee1.github.io/assets/files/amazon-research-note.pdf",
       "status": "open",
       "live_price": 253.28,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "return_pct": 2.54,
-      "benchmark_return_pct": -7.41,
-      "alpha": 9.95,
+      "benchmark_return_pct": -8.62,
+      "alpha": 11.16,
       "target_distance_pct": 8.58,
       "hit": null,
       "series": [
@@ -470,7 +470,7 @@
       "source": "live",
       "next_earnings": null,
       "direction": 1,
-      "signed_alpha": 9.95
+      "signed_alpha": 11.16
     },
     {
       "company": "Alphabet",
@@ -825,11 +825,7 @@
         }
       ],
       "source": "live",
-      "next_earnings": {
-        "date": "2027-02-09",
-        "source": "Yahoo",
-        "as_of": "2026-12-14"
-      },
+      "next_earnings": null,
       "direction": 1,
       "signed_alpha": 7.95
     },
@@ -847,10 +843,10 @@
       "report_url": "https://debjitmukherjee1.github.io/assets/files/alphabet-research-note.pdf",
       "status": "open",
       "live_price": 266.59,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "return_pct": -26.56,
-      "benchmark_return_pct": -9.57,
-      "alpha": -16.99,
+      "benchmark_return_pct": -10.75,
+      "alpha": -15.81,
       "target_distance_pct": 44.04,
       "hit": null,
       "series": [
@@ -1242,10 +1238,10 @@
       "report_url": "https://debjitmukherjee1.github.io/assets/files/visa-research-report.pdf",
       "status": "open",
       "live_price": 428.69,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "return_pct": 20.42,
-      "benchmark_return_pct": -6.34,
-      "alpha": 26.76,
+      "benchmark_return_pct": -7.57,
+      "alpha": 27.99,
       "target_distance_pct": -17.19,
       "hit": null,
       "series": [
@@ -1685,10 +1681,10 @@
       "report_url": "https://debjitmukherjee1.github.io/assets/files/coca-cola-research-note.pdf",
       "status": "open",
       "live_price": 93.43,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "return_pct": 7.39,
-      "benchmark_return_pct": -5.98,
-      "alpha": 13.37,
+      "benchmark_return_pct": -7.21,
+      "alpha": 14.6,
       "target_distance_pct": -7.95,
       "hit": null,
       "series": [
@@ -2086,11 +2082,7 @@
         }
       ],
       "source": "live",
-      "next_earnings": {
-        "date": "2027-02-09",
-        "source": "Yahoo",
-        "as_of": "2026-12-14"
-      },
+      "next_earnings": null,
       "direction": 0,
       "signed_alpha": 0.0
     },
@@ -2108,10 +2100,10 @@
       "report_url": "https://debjitmukherjee1.github.io/assets/files/microsoft-research-report.pdf",
       "status": "open",
       "live_price": 428.19,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "return_pct": -12.37,
-      "benchmark_return_pct": -9.57,
-      "alpha": -2.8,
+      "benchmark_return_pct": -10.75,
+      "alpha": -1.62,
       "target_distance_pct": 13.97,
       "hit": null,
       "series": [
@@ -2485,7 +2477,11 @@
         }
       ],
       "source": "live",
-      "next_earnings": null,
+      "next_earnings": {
+        "date": "2027-01-27",
+        "source": "Yahoo",
+        "as_of": "2026-12-16"
+      },
       "direction": 0,
       "signed_alpha": 0.0
     },
@@ -2503,10 +2499,10 @@
       "report_url": "https://debjitmukherjee1.github.io/assets/files/jpmorgan-research-report.pdf",
       "status": "open",
       "live_price": 294.09,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "return_pct": -18.95,
-      "benchmark_return_pct": -10.29,
-      "alpha": -8.66,
+      "benchmark_return_pct": -11.46,
+      "alpha": -7.49,
       "target_distance_pct": 9.83,
       "hit": null,
       "series": [
@@ -2854,7 +2850,7 @@
       "source": "live",
       "next_earnings": null,
       "direction": -1,
-      "signed_alpha": 8.66
+      "signed_alpha": 7.49
     },
     {
       "company": "NVIDIA",
@@ -2870,10 +2866,10 @@
       "report_url": "https://debjitmukherjee1.github.io/assets/files/nvidia-research-report.pdf",
       "status": "open",
       "live_price": 123.62,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "return_pct": -45.78,
-      "benchmark_return_pct": -9.65,
-      "alpha": -36.13,
+      "benchmark_return_pct": -10.83,
+      "alpha": -34.95,
       "target_distance_pct": 61.79,
       "hit": null,
       "series": [
@@ -3185,7 +3181,7 @@
       "source": "live",
       "next_earnings": null,
       "direction": -1,
-      "signed_alpha": 36.13
+      "signed_alpha": 34.95
     },
     {
       "company": "Apple",
@@ -3201,10 +3197,10 @@
       "report_url": "https://debjitmukherjee1.github.io/assets/files/apple-investment-report.pdf",
       "status": "open",
       "live_price": 332.67,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "return_pct": -0.18,
-      "benchmark_return_pct": -6.99,
-      "alpha": 6.81,
+      "benchmark_return_pct": -8.2,
+      "alpha": 8.02,
       "target_distance_pct": -9.22,
       "hit": null,
       "series": [
@@ -3640,10 +3636,10 @@
       "report_url": "https://debjitmukherjee1.github.io/assets/files/tesla-research-note-jul2026.pdf",
       "status": "open",
       "live_price": 362.57,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "return_pct": 15.84,
-      "benchmark_return_pct": -5.77,
-      "alpha": 21.61,
+      "benchmark_return_pct": -7.0,
+      "alpha": 22.84,
       "target_distance_pct": -18.08,
       "hit": null,
       "series": [
@@ -4063,10 +4059,10 @@
       "report_url": "https://debjitmukherjee1.github.io/assets/files/costco-research-report.pdf",
       "status": "open",
       "live_price": 1036.56,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "return_pct": 4.8,
-      "benchmark_return_pct": -8.81,
-      "alpha": 13.61,
+      "benchmark_return_pct": -10.0,
+      "alpha": 14.8,
       "target_distance_pct": -5.75,
       "hit": null,
       "series": [
@@ -4254,10 +4250,10 @@
       "report_url": "https://debjitmukherjee1.github.io/assets/files/eli-lilly-research-report.pdf",
       "status": "open",
       "live_price": 1363.35,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "return_pct": -3.82,
-      "benchmark_return_pct": -7.86,
-      "alpha": 4.04,
+      "benchmark_return_pct": -9.06,
+      "alpha": 5.24,
       "target_distance_pct": -37.36,
       "hit": null,
       "series": [
@@ -4389,7 +4385,7 @@
       "source": "live",
       "next_earnings": null,
       "direction": -1,
-      "signed_alpha": -4.04
+      "signed_alpha": -5.24
     },
     {
       "company": "ExxonMobil",
@@ -4405,10 +4401,10 @@
       "report_url": "https://debjitmukherjee1.github.io/assets/files/exxonmobil-research-report.pdf",
       "status": "open",
       "live_price": 151.23,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "return_pct": -8.05,
-      "benchmark_return_pct": -7.13,
-      "alpha": -0.92,
+      "benchmark_return_pct": -8.34,
+      "alpha": 0.29,
       "target_distance_pct": 1.83,
       "hit": null,
       "series": [
@@ -4512,7 +4508,7 @@
       "source": "live",
       "next_earnings": null,
       "direction": -1,
-      "signed_alpha": 0.92
+      "signed_alpha": -0.29
     }
   ]
 }
