@@ -1,21 +1,21 @@
 {
-  "updated_at": "21 Dec 2026 13:24 UTC",
-  "total_calls": 15,
+  "updated_at": "22 Dec 2026 04:34 UTC",
+  "total_calls": 16,
   "closed_calls": 3,
   "hit_rate_pct": 33.3,
-  "average_alpha_pct": 2.17,
-  "directional_calls": 8,
-  "avg_signed_alpha_pct": 9.63,
+  "average_alpha_pct": 2.02,
+  "directional_calls": 9,
+  "avg_signed_alpha_pct": 8.84,
   "directional_right": 7,
   "hold_calls": 7,
-  "hold_avg_abs_alpha_pct": 13.05,
+  "hold_avg_abs_alpha_pct": 12.3,
   "india_embargo_days": 365,
   "best_call": {
     "company": "NVIDIA",
     "rating": "REDUCE",
     "call_date": "2026-08-27",
-    "alpha": -32.5,
-    "signed_alpha": 32.5
+    "alpha": -33.02,
+    "signed_alpha": 33.02
   },
   "worst_call": {
     "company": "Alphabet",
