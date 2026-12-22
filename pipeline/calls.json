@@ -208,5 +208,19 @@
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/exxonmobil-research-report.pdf",
     "status": "open"
+  },
+  {
+    "company": "Caterpillar",
+    "ticker": "CAT",
+    "yahoo_symbol": "CAT",
+    "market": "US",
+    "benchmark": "S&P 500",
+    "call_date": "2026-12-21",
+    "rating": "REDUCE",
+    "price_at_call": 581.44,
+    "target": 494,
+    "currency": "USD",
+    "report_url": "https://debjitmukherjee.com/assets/files/caterpillar-research-report.pdf",
+    "status": "open"
   }
 ]
