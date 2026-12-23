@@ -137,7 +137,7 @@
     "target": 200,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/nvidia-research-report.pdf",
-    "status": "open"
+    "status": "closed"
   },
   {
     "company": "Apple",
@@ -179,7 +179,7 @@
     "target": 977,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/costco-research-report.pdf",
-    "status": "open"
+    "status": "closed"
   },
   {
     "company": "Eli Lilly",
@@ -221,6 +221,34 @@
     "target": 494,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/caterpillar-research-report.pdf",
+    "status": "open"
+  },
+  {
+    "company": "NVIDIA",
+    "ticker": "NVDA",
+    "yahoo_symbol": "NVDA",
+    "market": "US",
+    "benchmark": "S&P 500",
+    "call_date": "2026-12-22",
+    "rating": "BUY",
+    "price_at_call": 134.93,
+    "target": 197.01,
+    "currency": "USD",
+    "report_url": "https://debjitmukherjee.com/assets/files/nvidia-research-report-dec-2026.pdf",
+    "status": "open"
+  },
+  {
+    "company": "Costco",
+    "ticker": "COST",
+    "yahoo_symbol": "COST",
+    "market": "US",
+    "benchmark": "S&P 500",
+    "call_date": "2026-12-22",
+    "rating": "REDUCE",
+    "price_at_call": 1047.7,
+    "target": 1008.58,
+    "currency": "USD",
+    "report_url": "https://debjitmukherjee.com/assets/files/costco-research-report-dec-2026.pdf",
     "status": "open"
   }
 ]
