@@ -81,7 +81,7 @@
     "target": 355,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/visa-research-report.pdf",
-    "status": "open"
+    "status": "closed"
   },
   {
     "company": "Coca-Cola",
@@ -95,7 +95,7 @@
     "target": 86,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/coca-cola-research-note.pdf",
-    "status": "open"
+    "status": "closed"
   },
   {
     "company": "Microsoft",
@@ -109,7 +109,7 @@
     "target": 488,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/microsoft-research-report.pdf",
-    "status": "open"
+    "status": "closed"
   },
   {
     "company": "JPMorgan Chase",
@@ -123,7 +123,7 @@
     "target": 323,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/jpmorgan-research-report.pdf",
-    "status": "open"
+    "status": "closed"
   },
   {
     "company": "NVIDIA",
@@ -151,7 +151,7 @@
     "target": 302,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/apple-investment-report.pdf",
-    "status": "open"
+    "status": "closed"
   },
   {
     "company": "Tesla",
@@ -165,7 +165,7 @@
     "target": 297,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/tesla-research-note-jul2026.pdf",
-    "status": "open"
+    "status": "closed"
   },
   {
     "company": "Costco",
@@ -207,7 +207,7 @@
     "target": 154,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/exxonmobil-research-report.pdf",
-    "status": "open"
+    "status": "closed"
   },
   {
     "company": "Caterpillar",
@@ -249,6 +249,104 @@
     "target": 1008.58,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/costco-research-report-dec-2026.pdf",
+    "status": "open"
+  },
+  {
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "yahoo_symbol": "MSFT",
+    "market": "US",
+    "benchmark": "S&P 500",
+    "call_date": "2026-12-23",
+    "rating": "BUY",
+    "price_at_call": 460.21,
+    "target": 539.42,
+    "currency": "USD",
+    "report_url": "https://debjitmukherjee.com/assets/files/microsoft-research-report-dec-2026.pdf",
+    "status": "open"
+  },
+  {
+    "company": "JPMorgan Chase",
+    "ticker": "JPM",
+    "yahoo_symbol": "JPM",
+    "market": "US",
+    "benchmark": "S&P 500",
+    "call_date": "2026-12-23",
+    "rating": "ACCUMULATE",
+    "price_at_call": 308.99,
+    "target": 329.29,
+    "currency": "USD",
+    "report_url": "https://debjitmukherjee.com/assets/files/jpmorgan-research-report-dec-2026.pdf",
+    "status": "open"
+  },
+  {
+    "company": "Tesla",
+    "ticker": "TSLA",
+    "yahoo_symbol": "TSLA",
+    "market": "US",
+    "benchmark": "S&P 500",
+    "call_date": "2026-12-23",
+    "rating": "REDUCE",
+    "price_at_call": 394.02,
+    "target": 295.61,
+    "currency": "USD",
+    "report_url": "https://debjitmukherjee.com/assets/files/tesla-research-note-dec-2026.pdf",
+    "status": "open"
+  },
+  {
+    "company": "Apple",
+    "ticker": "AAPL",
+    "yahoo_symbol": "AAPL",
+    "market": "US",
+    "benchmark": "S&P 500",
+    "call_date": "2026-12-23",
+    "rating": "REDUCE",
+    "price_at_call": 342.43,
+    "target": 315.6,
+    "currency": "USD",
+    "report_url": "https://debjitmukherjee.com/assets/files/apple-investment-report-dec-2026.pdf",
+    "status": "open"
+  },
+  {
+    "company": "Visa",
+    "ticker": "V",
+    "yahoo_symbol": "V",
+    "market": "US",
+    "benchmark": "S&P 500",
+    "call_date": "2026-12-23",
+    "rating": "REDUCE",
+    "price_at_call": 440.76,
+    "target": 434.44,
+    "currency": "USD",
+    "report_url": "https://debjitmukherjee.com/assets/files/visa-research-report-dec-2026.pdf",
+    "status": "open"
+  },
+  {
+    "company": "Coca-Cola",
+    "ticker": "KO",
+    "yahoo_symbol": "KO",
+    "market": "US",
+    "benchmark": "S&P 500",
+    "call_date": "2026-12-23",
+    "rating": "REDUCE",
+    "price_at_call": 93.59,
+    "target": 91.2,
+    "currency": "USD",
+    "report_url": "https://debjitmukherjee.com/assets/files/coca-cola-research-note-dec-2026.pdf",
+    "status": "open"
+  },
+  {
+    "company": "ExxonMobil",
+    "ticker": "XOM",
+    "yahoo_symbol": "XOM",
+    "market": "US",
+    "benchmark": "S&P 500",
+    "call_date": "2026-12-23",
+    "rating": "REDUCE",
+    "price_at_call": 159.18,
+    "target": 151.0,
+    "currency": "USD",
+    "report_url": "https://debjitmukherjee.com/assets/files/exxonmobil-research-report-dec-2026.pdf",
     "status": "open"
   }
 ]
