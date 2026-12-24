@@ -15,8 +15,8 @@ For each call in calls.json, computes:
                               at any point between call_date and the closing date?
   - series                 : since-call daily closes, for the sparkline
 
-A "closed" call's closing price/date is the price_at_call/call_date of whichever
-open call on the same ticker came after it (its revision). If a live fetch fails
+A "closed" call's closing price/date is the price_at_call/call_date of the next
+call on the same ticker (its revision). If a live fetch fails
 for a given symbol, that call's previous committed figures are kept and marked
 stale rather than silently overwritten with fabricated numbers.
 
@@ -78,12 +78,12 @@ def _nearest_on_or_before(dates, closes, target_date):
 
 
 def find_successor(calls, call):
-    """The open call (same ticker) with the earliest call_date after this
-    one's — i.e. whatever revision superseded it."""
+    """The next call on the same ticker, by call_date — i.e. whatever revision
+    superseded this one. It may itself be closed by now: a call stays frozen
+    where its own successor replaced it, not at the latest revision."""
     candidates = [c for c in calls
                   if c["yahoo_symbol"] == call["yahoo_symbol"]
                   and c is not call
-                  and c["status"] == "open"
                   and _d(c["call_date"]) > _d(call["call_date"])]
     if not candidates:
         return None
