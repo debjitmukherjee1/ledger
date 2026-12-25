@@ -1,5 +1,5 @@
 {
-  "updated_at": "25 Dec 2026 12:29 UTC",
+  "updated_at": "25 Dec 2026 20:12 UTC",
   "calls": [
     {
       "company": "Amazon",
@@ -13,14 +13,14 @@
       "target": 275,
       "currency": "USD",
       "report_url": "https://debjitmukherjee.com/assets/files/amazon-research-note.pdf",
-      "status": "open",
-      "live_price": 274.21,
-      "as_of": "2026-12-25",
-      "return_pct": 11.02,
+      "status": "closed",
+      "live_price": 274.3,
+      "as_of": "2026-12-24",
+      "return_pct": 11.05,
       "benchmark_return_pct": -1.49,
-      "alpha": 12.51,
-      "target_distance_pct": 0.29,
-      "hit": null,
+      "alpha": 12.54,
+      "target_distance_pct": 0.26,
+      "hit": true,
       "series": [
         {
           "d": "2026-07-09",
@@ -502,7 +502,7 @@
       "source": "live",
       "next_earnings": null,
       "direction": 1,
-      "signed_alpha": 12.51
+      "signed_alpha": 12.54
     },
     {
       "company": "Alphabet",
@@ -873,14 +873,14 @@
       "target": 384,
       "currency": "USD",
       "report_url": "https://debjitmukherjee.com/assets/files/alphabet-research-note.pdf",
-      "status": "open",
+      "status": "closed",
       "live_price": 292.91,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-24",
       "return_pct": -19.31,
       "benchmark_return_pct": -3.79,
       "alpha": -15.52,
       "target_distance_pct": 31.1,
-      "hit": null,
+      "hit": false,
       "series": [
         {
           "d": "2026-08-05",
@@ -3020,11 +3020,7 @@
         }
       ],
       "source": "live",
-      "next_earnings": {
-        "date": "2027-01-14",
-        "source": "Yahoo",
-        "as_of": "2026-12-25"
-      },
+      "next_earnings": null,
       "direction": -1,
       "signed_alpha": 9.61
     },
@@ -4297,7 +4293,11 @@
         }
       ],
       "source": "live",
-      "next_earnings": null,
+      "next_earnings": {
+        "date": "2027-01-27",
+        "source": "Yahoo",
+        "as_of": "2026-12-25"
+      },
       "direction": 0,
       "signed_alpha": 0.0
     },
@@ -5037,11 +5037,7 @@
         }
       ],
       "source": "live",
-      "next_earnings": {
-        "date": "2027-01-14",
-        "source": "Yahoo",
-        "as_of": "2026-12-25"
-      },
+      "next_earnings": null,
       "direction": 1,
       "signed_alpha": 0.1
     },
@@ -5076,7 +5072,11 @@
         }
       ],
       "source": "live",
-      "next_earnings": null,
+      "next_earnings": {
+        "date": "2027-01-27",
+        "source": "Yahoo",
+        "as_of": "2026-12-25"
+      },
       "direction": -1,
       "signed_alpha": 0.84
     },
@@ -5219,6 +5219,68 @@
       "next_earnings": null,
       "direction": -1,
       "signed_alpha": 0.09
+    },
+    {
+      "company": "Alphabet",
+      "ticker": "GOOGL",
+      "yahoo_symbol": "GOOGL",
+      "market": "US",
+      "benchmark": "S&P 500",
+      "call_date": "2026-12-24",
+      "rating": "BUY",
+      "price_at_call": 292.91,
+      "target": 332.91,
+      "currency": "USD",
+      "report_url": "https://debjitmukherjee.com/assets/files/alphabet-research-note-dec-2026.pdf",
+      "status": "open",
+      "live_price": 292.91,
+      "as_of": "2026-12-25",
+      "return_pct": 0.0,
+      "benchmark_return_pct": 0.0,
+      "alpha": 0.0,
+      "target_distance_pct": 13.66,
+      "hit": null,
+      "series": [
+        {
+          "d": "2026-12-24",
+          "c": 292.91
+        }
+      ],
+      "source": "live",
+      "next_earnings": null,
+      "direction": 1,
+      "signed_alpha": 0.0
+    },
+    {
+      "company": "Amazon",
+      "ticker": "AMZN",
+      "yahoo_symbol": "AMZN",
+      "market": "US",
+      "benchmark": "S&P 500",
+      "call_date": "2026-12-24",
+      "rating": "HOLD",
+      "price_at_call": 274.3,
+      "target": 279.41,
+      "currency": "USD",
+      "report_url": "https://debjitmukherjee.com/assets/files/amazon-research-note-dec-2026.pdf",
+      "status": "open",
+      "live_price": 274.21,
+      "as_of": "2026-12-25",
+      "return_pct": -0.03,
+      "benchmark_return_pct": 0.0,
+      "alpha": -0.03,
+      "target_distance_pct": 1.9,
+      "hit": null,
+      "series": [
+        {
+          "d": "2026-12-24",
+          "c": 274.21
+        }
+      ],
+      "source": "live",
+      "next_earnings": null,
+      "direction": 0,
+      "signed_alpha": 0.0
     }
   ]
 }
