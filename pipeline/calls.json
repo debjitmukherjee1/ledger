@@ -11,7 +11,7 @@
     "target": 275,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/amazon-research-note.pdf",
-    "status": "open"
+    "status": "closed"
   },
   {
     "company": "Alphabet",
@@ -67,7 +67,7 @@
     "target": 384,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/alphabet-research-note.pdf",
-    "status": "open"
+    "status": "closed"
   },
   {
     "company": "Visa",
@@ -347,6 +347,34 @@
     "target": 151.0,
     "currency": "USD",
     "report_url": "https://debjitmukherjee.com/assets/files/exxonmobil-research-report-dec-2026.pdf",
+    "status": "open"
+  },
+  {
+    "company": "Alphabet",
+    "ticker": "GOOGL",
+    "yahoo_symbol": "GOOGL",
+    "market": "US",
+    "benchmark": "S&P 500",
+    "call_date": "2026-12-24",
+    "rating": "BUY",
+    "price_at_call": 292.91,
+    "target": 332.91,
+    "currency": "USD",
+    "report_url": "https://debjitmukherjee.com/assets/files/alphabet-research-note-dec-2026.pdf",
+    "status": "open"
+  },
+  {
+    "company": "Amazon",
+    "ticker": "AMZN",
+    "yahoo_symbol": "AMZN",
+    "market": "US",
+    "benchmark": "S&P 500",
+    "call_date": "2026-12-24",
+    "rating": "HOLD",
+    "price_at_call": 274.3,
+    "target": 279.41,
+    "currency": "USD",
+    "report_url": "https://debjitmukherjee.com/assets/files/amazon-research-note-dec-2026.pdf",
     "status": "open"
   }
 ]
