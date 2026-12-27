@@ -51,6 +51,14 @@ def build_summary(calls, updated):
     directional = [c for c in calls if c.get("direction", 0) != 0]
     holds = [c for c in calls if c.get("direction", 0) == 0]
     avg_signed = round(sum(c["signed_alpha"] for c in directional) / len(directional), 2) if directional else None
+    # The same average split by status: new calls start near zero, so a batch of them
+    # pulls the overall figure down without the older calls having lost anything.
+    dir_closed = [c for c in directional if c["status"] == "closed"]
+    dir_open = [c for c in directional if c["status"] != "closed"]
+
+    def mean_signed(cs):
+        return round(sum(c["signed_alpha"] for c in cs) / len(cs), 2) if cs else None
+
     right = sum(1 for c in directional if c["signed_alpha"] > 0)
     best = max(directional, key=lambda c: c["signed_alpha"]) if directional else None
     worst = min(directional, key=lambda c: c["signed_alpha"]) if directional else None
@@ -68,6 +76,10 @@ def build_summary(calls, updated):
         "average_alpha_pct": avg_alpha,
         "directional_calls": len(directional),
         "avg_signed_alpha_pct": avg_signed,
+        "directional_closed_calls": len(dir_closed),
+        "avg_signed_alpha_closed_pct": mean_signed(dir_closed),
+        "directional_open_calls": len(dir_open),
+        "avg_signed_alpha_open_pct": mean_signed(dir_open),
         "directional_right": right,
         "hold_calls": len(holds),
         "hold_avg_abs_alpha_pct": hold_avg_abs,

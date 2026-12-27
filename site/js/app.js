@@ -83,9 +83,11 @@ function sparkSvg(series) {
 function renderSummary() {
   const s = state.summary;
   const stats = [
+    ["Call alpha (avg)", s.avg_signed_alpha_pct == null ? "—" : pct(s.avg_signed_alpha_pct), s.directional_calls ? `${s.directional_right} of ${s.directional_calls} BUY/REDUCE calls right so far · ${s.hold_calls} HOLDs excluded` : ""],
+    ["Closed calls (avg)", s.avg_signed_alpha_closed_pct == null ? "—" : pct(s.avg_signed_alpha_closed_pct), s.directional_closed_calls ? `call alpha on ${s.directional_closed_calls} BUY/REDUCE calls, final` : ""],
+    ["Open calls (avg)", s.avg_signed_alpha_open_pct == null ? "—" : pct(s.avg_signed_alpha_open_pct), s.directional_open_calls ? `call alpha on ${s.directional_open_calls} BUY/REDUCE calls, still moving` : ""],
     ["Total calls", s.total_calls, ""],
     ["Hit rate (closed)", s.hit_rate_pct == null ? "—" : `${s.hit_rate_pct}%`, s.closed_calls ? `${s.closed_calls} closed` : "no closed calls yet"],
-    ["Call alpha (avg)", s.avg_signed_alpha_pct == null ? "—" : pct(s.avg_signed_alpha_pct), s.directional_calls ? `${s.directional_right} of ${s.directional_calls} BUY/REDUCE calls right so far · ${s.hold_calls} HOLDs excluded` : ""],
     ["Best call", s.best_call ? `${escL(s.best_call.company)}` : "—", s.best_call ? `${escL(s.best_call.rating)} · ${pct(s.best_call.signed_alpha)} call alpha` : ""],
     ["Worst call", s.worst_call ? `${escL(s.worst_call.company)}` : "—", s.worst_call ? `${escL(s.worst_call.rating)} · ${pct(s.worst_call.signed_alpha)} call alpha` : ""],
   ];

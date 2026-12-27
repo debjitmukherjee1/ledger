@@ -281,3 +281,5 @@ table.calls-table { font-size: 14px; }
   .stat-row .stat:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .filter-row { flex-direction: column; align-items: flex-start; }
 }
+/* seven summary tiles: 4 + 3 on wide screens instead of 6 + 1 */
+@media (min-width: 900px) { #summary-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..500&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=2" />
   <link rel="stylesheet" href="css/suite.css" />
 </head>
 <body>
@@ -124,7 +124,7 @@
         <li><strong>Hit / miss (closed calls only)</strong> — a call closes when a later report revises it (e.g. a HOLD later revised to ACCUMULATE). Its window runs from its own call date to the date of the revision, using the revision's price as the closing price. It's marked a <strong>hit</strong> if the price ever crossed the target during that window (reached it on the way up for an upside thesis, or fell to it for a downside/fair-value thesis) — otherwise a <strong>miss</strong>.</li>
       </ol>
       <p class="muted small"><strong>Publication delay for India.</strong> Calls on Indian-market names appear on Ledger only once they are 12 months old. Every call is still recorded on the day it is made; the delay applies to publication, and the track record is computed only from what is published.</p>
-      <p class="muted small">Where a call was revised, both the closed original and the open revision are kept — nothing is deleted from the record. The summary header's hit rate is computed over closed calls; call alpha and best/worst over every BUY/ACCUMULATE/REDUCE row, open and closed alike.</p>
+      <p class="muted small">Where a call was revised, both the closed original and the open revision are kept — nothing is deleted from the record. The summary header's hit rate is computed over closed calls; call alpha and best/worst over every BUY/ACCUMULATE/REDUCE row, open and closed alike. Every call counts equally and a new one starts near zero, so the overall average drops when I log several at once. That is why the closed and open averages are shown beside it.</p>
       <p class="disclaimer">Personal, educational research tool. Prices refresh once daily from an unofficial free endpoint, not in real time. Past calls are not a guarantee of future ones. <strong>Not investment advice, not a solicitation, not SEBI-registered research.</strong></p>
     </section>
   </main>
@@ -143,7 +143,7 @@
     </p>
   </footer>
 
-  <script src="js/app.js?v=2"></script>
+  <script src="js/app.js?v=3"></script>
   <script src="js/suite.js"></script>
 </body>
 </html>
