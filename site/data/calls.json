@@ -4859,7 +4859,7 @@
       "call_date": "2026-12-21",
       "rating": "REDUCE",
       "price_at_call": 581.44,
-      "target": 494,
+      "target": 479,
       "currency": "USD",
       "report_url": "https://debjitmukherjee.com/assets/files/caterpillar-research-report.pdf",
       "status": "open",
@@ -4868,7 +4868,7 @@
       "return_pct": 1.26,
       "benchmark_return_pct": 1.11,
       "alpha": 0.15,
-      "target_distance_pct": -16.1,
+      "target_distance_pct": -18.65,
       "hit": null,
       "series": [
         {
