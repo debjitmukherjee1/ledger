@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       # the latest main now, while the tree is still clean (pulling later,
@@ -107,5 +107,23 @@ jobs:
         with:
           path: site
 
+      # deploy-pages looks up the "github-pages" artifact by listing this run's
+      # artifacts about a second after upload-pages-artifact finalizes it. Now
+      # and then GitHub's listing hasn't caught up yet, so the deploy finds
+      # "0 artifact(s)" and fails even though the upload succeeded (seen on
+      # 2026-12-16 and 2026-12-30; the next day's run passed both times with
+      # no change). The data commit above has already landed by then, so the
+      # only casualty is a stale site. Give it one more go after a short wait
+      # instead of leaving the site a day behind; a second failure still fails
+      # the job.
       - id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+
+      - name: Wait before retrying the Pages deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
