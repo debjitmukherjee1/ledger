@@ -1,18 +1,18 @@
 {
-  "updated_at": "31 Dec 2026 13:21 UTC",
+  "updated_at": "01 Jan 2027 13:52 UTC",
   "total_calls": 27,
   "closed_calls": 14,
   "hit_rate_pct": 57.1,
-  "average_alpha_pct": 1.58,
+  "average_alpha_pct": 1.69,
   "directional_calls": 19,
-  "avg_signed_alpha_pct": 4.0,
+  "avg_signed_alpha_pct": 3.84,
   "directional_closed_calls": 7,
   "avg_signed_alpha_closed_pct": 10.93,
   "directional_open_calls": 12,
-  "avg_signed_alpha_open_pct": -0.04,
-  "directional_right": 13,
+  "avg_signed_alpha_open_pct": -0.3,
+  "directional_right": 11,
   "hold_calls": 8,
-  "hold_avg_abs_alpha_pct": 11.45,
+  "hold_avg_abs_alpha_pct": 11.48,
   "india_embargo_days": 365,
   "best_call": {
     "company": "NVIDIA",
@@ -22,10 +22,10 @@
     "signed_alpha": 35.47
   },
   "worst_call": {
-    "company": "Alphabet",
-    "rating": "BUY",
-    "call_date": "2026-12-24",
-    "alpha": -2.37,
-    "signed_alpha": -2.37
+    "company": "ExxonMobil",
+    "rating": "REDUCE",
+    "call_date": "2026-12-23",
+    "alpha": 4.39,
+    "signed_alpha": -4.39
   }
 }
